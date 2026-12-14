@@ -231,7 +231,7 @@ const SECTIONS=[
  {id:"P08",st:"PROPOSAL · D-11",type:"single",req:1,lv:"Fact",q:"From which geographic area does the registry collect data? If several apply, please choose the widest.",help:["G3"],opts:["Single institution","Several institutions within one country","Region within one country","Whole country","Several European countries","Worldwide, including non-European countries",DK,NA],note:"'Several European countries' or 'Worldwide' → C08, C14."},
  {id:"P09",st:"PROPOSAL · D-10",type:"single",req:1,lv:"Fact",q:"What type of organisation operates the registry, i.e. is responsible for it? Please choose the main operator.",opts:["Public authority or agency","University or research institute","Hospital or other healthcare provider","Scientific or medical society or other health professionals' organisation","Patient organisation","Health insurance fund","International or supranational body","Private for-profit company","Non-profit organisation or foundation (e.g., charity, non-profit limited company)","Other",DK,NA]},
  {id:"P10",st:"PROPOSAL · D-04",type:"single",req:1,lv:"Fact",q:"Which of the following describes the legal entity that operates the registry?",hint:"The answer refers to the legal entity as a whole, regardless of how many registries it operates.",help:["G10"],opts:["A natural person (e.g., an individual researcher or physician)","A legal entity with fewer than 10 staff and an annual turnover and/or annual balance sheet total of no more than EUR 2 million (micro-enterprise)","A larger legal entity (e.g., a university, hospital or authority hosting the registry)",DK,NA],note:"No skip; all respondents see EHDS items (R1-6 open). Threshold text per K1 ('and/or'); the V02 draft text reads 'or' – to be corrected."},
- {id:"P11",st:"PROPOSAL · D-09",type:"single",req:1,lv:"Fact",q:"Approximately how many persons are included in the registry in total?",opts:["Fewer than 100","100 to 499","500 to 999","1,000 to 4,999","5,000 to 10,000","10,001 to 100,000","100,001 to 1,000,000","More than 1,000,000",DK,NA]},
+ {id:"P11",st:"PROPOSAL · D-09",type:"year",ph:"e.g. 25000",req:1,lv:"Fact",q:"Approximately how many persons are included in the registry in total? Please enter an approximate number.",min:1,max:1000000000,opts:[DK,NA],note:"Numeric field (approximate number) instead of size bands, the alternative named in V02 (D-09). Bands for analysis are derived afterwards (e.g. <100, 100–999, 1,000–9,999, 10,000–100,000, >100,000 to 1 million, >1 million). EUSurvey Number element + separate single choice for DK/NA."},
  {id:"P12",st:"PROPOSAL",type:"single",req:1,lv:"Assessment",q:"How confident are you in answering questions about the legal framework of your registry?",opts:["Very confident","Fairly confident","Not very confident","Not at all confident"]}
 ]},
 {id:"modA",title:"Module A – Landscape",level:"Fact",levelLabel:"Facts about your registry",mins:4,items:[
@@ -343,7 +343,7 @@ function renderItem(it){
     body=`${f}<div class="count"><span data-count="${name}">${val.length}</span> / ${it.chars} characters</div>`;
   } else if(it.type==="year"){
     const yv=(v&&!it.opts.includes(v))?v:"";
-    body=`<div><input class="num" type="number" name="${name}" min="${it.min}" max="${it.max}" placeholder="YYYY" value="${esc(yv)}"></div>
+    body=`<div><input class="num" type="number" name="${name}" min="${it.min}" max="${it.max}" placeholder="${it.ph||"YYYY"}" value="${esc(yv)}"></div>
       <div class="opts" style="margin-top:6px">${it.opts.map(o=>`<label><input type="radio" name="${name}_alt" value="${esc(o)}" ${v===o?"checked":""}><span>${esc(o)}</span></label>`).join("")}</div>`;
   } else if(it.type==="matrix"){
     const vs=v||{};
@@ -454,7 +454,7 @@ function validate(){
       if(it.req&&missing.length) msg=`Please answer all rows (${missing.length} missing).`;
     } else if(it.type==="year"){
       if(it.req&&!v) msg="This field is required.";
-      else if(v&&!it.opts.includes(v)&&(+v<it.min||+v>it.max)) msg=`Please enter a year between ${it.min} and ${it.max}.`;
+      else if(v&&!it.opts.includes(v)&&(+v<it.min||+v>it.max)) msg=it.ph?`Please enter a number of at least ${it.min}.`:`Please enter a year between ${it.min} and ${it.max}.`;
     } else if(it.req&&(!v||(Array.isArray(v)&&!v.length))) msg="This field is required.";
     if(msg){ok=false; el.classList.add("error"); el.querySelector(".errmsg").textContent=msg; first=first||el;}
   });
