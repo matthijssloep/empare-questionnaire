@@ -1,0 +1,3137 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE surveyProject SYSTEM "https://www.soscisurvey.de/templates/doctype.survey.dtd">
+<surveyProject version="2.5" timestamp="2026-12-16 15:00:00" program="oFb" progversion="4.0.04 1430">
+<title>EMPARE V02 test</title>
+<description>EMPARE European registry operator survey, questionnaire V02 (15 Dec 2026) – test build</description>
+<attributes.specific program="ofb">
+<attr id="language">eng</attr>
+</attributes.specific>
+<section>
+<title>Texts and headings</title>
+<attributes.specific program="ofb">
+<attr id="id">TX</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+<question>
+<description>Introduction</description>
+<class>TextContent</class>
+<title>EMPARE – European registry operator survey</title>
+<explanation>EMPARE, a working group of the European Federation for Medical Informatics (EFMI), is mapping medical registries in Europe and asking how their operators experience the legal framework and prepare for the European Health Data Space (EHDS, Regulation (EU) 2025/327).
+
+This survey is addressed to persons who lead or govern a registry. Please complete one questionnaire per registry; if you are responsible for several registries, please answer separately for each. Please answer all questions for the registry you describe, not for your organisation as a whole. Responses from several registries in the same country are very welcome.
+
+Completion takes about 25 minutes. Participation is voluntary; you can stop at any time. 'Don't know' is always an acceptable answer.
+
+Results are published only in aggregated form, country results only where enough registries have responded. How we process your answers: [privacy notice, link to be added].</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="alignment">default</attr>
+<attr id="character">plain</attr>
+</attributes.specific>
+</question>
+<question>
+<description>G1 working definition</description>
+<class>TextContent</class>
+<title>Working definition of a registry</title>
+<explanation>‘Medical registry’: an organised system designed for the long term that uses observational methods to collect uniform data, without additional intervention, on a population that is defined by a particular disease or group of diseases, a particular condition, particular treatment procedures, participation in particular screening examinations or a particular exposure, and that is followed over time.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="alignment">default</attr>
+<attr id="character">plain</attr>
+</attributes.specific>
+</question>
+<question>
+<description>Heading C-I</description>
+<class>TextContent</class>
+<title>Part C-I: Facts about the legal basis of your registry</title>
+<explanation>Please answer as far as you know; 'Don't know' is a valid answer.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="alignment">default</attr>
+<attr id="character">plain</attr>
+</attributes.specific>
+</question>
+<question>
+<description>Heading C-II</description>
+<class>TextContent</class>
+<title>Part C-II: Your experience with the legal framework</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+<attr id="alignment">default</attr>
+<attr id="character">plain</attr>
+</attributes.specific>
+</question>
+<question>
+<description>Heading C-III</description>
+<class>TextContent</class>
+<title>Part C-III: The EHDS – your registry's role and preparation (to your knowledge)</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+<attr id="alignment">default</attr>
+<attr id="character">plain</attr>
+</attributes.specific>
+</question>
+<question>
+<description>Heading C-IV</description>
+<class>TextContent</class>
+<title>Part C-IV: Gaps and level of action</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+<attr id="alignment">default</attr>
+<attr id="character">plain</attr>
+</attributes.specific>
+</question>
+</section>
+<section>
+<title>Introduction &amp; registry profile</title>
+<attributes.specific program="ofb">
+<attr id="id">PR</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+<question>
+<description>P01 eligibility</description>
+<class>select</class>
+<title>Are you responsible for, or authorised to answer on behalf of, the registry you will describe in this survey?</title>
+<explanation>If you are responsible for several registries, please complete one questionnaire per registry.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P02 country</description>
+<class>dropdown</class>
+<title>In which country is the organisation that operates the registry established?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Austria</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Belgium</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Bulgaria</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Croatia</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Cyprus</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Czechia</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Denmark</text>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Estonia</text>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Finland</text>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+</attributes.specific>
+</item>
+<item>
+<text>France</text>
+<attributes.specific program="ofb">
+<attr id="id">10</attr>
+<attr id="pos">10</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Germany</text>
+<attributes.specific program="ofb">
+<attr id="id">11</attr>
+<attr id="pos">11</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Greece</text>
+<attributes.specific program="ofb">
+<attr id="id">12</attr>
+<attr id="pos">12</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Hungary</text>
+<attributes.specific program="ofb">
+<attr id="id">13</attr>
+<attr id="pos">13</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Ireland</text>
+<attributes.specific program="ofb">
+<attr id="id">14</attr>
+<attr id="pos">14</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Italy</text>
+<attributes.specific program="ofb">
+<attr id="id">15</attr>
+<attr id="pos">15</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Latvia</text>
+<attributes.specific program="ofb">
+<attr id="id">16</attr>
+<attr id="pos">16</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Lithuania</text>
+<attributes.specific program="ofb">
+<attr id="id">17</attr>
+<attr id="pos">17</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Luxembourg</text>
+<attributes.specific program="ofb">
+<attr id="id">18</attr>
+<attr id="pos">18</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Malta</text>
+<attributes.specific program="ofb">
+<attr id="id">19</attr>
+<attr id="pos">19</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Netherlands</text>
+<attributes.specific program="ofb">
+<attr id="id">20</attr>
+<attr id="pos">20</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Poland</text>
+<attributes.specific program="ofb">
+<attr id="id">21</attr>
+<attr id="pos">21</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Portugal</text>
+<attributes.specific program="ofb">
+<attr id="id">22</attr>
+<attr id="pos">22</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Romania</text>
+<attributes.specific program="ofb">
+<attr id="id">23</attr>
+<attr id="pos">23</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Slovakia</text>
+<attributes.specific program="ofb">
+<attr id="id">24</attr>
+<attr id="pos">24</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Slovenia</text>
+<attributes.specific program="ofb">
+<attr id="id">25</attr>
+<attr id="pos">25</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Spain</text>
+<attributes.specific program="ofb">
+<attr id="id">26</attr>
+<attr id="pos">26</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Sweden</text>
+<attributes.specific program="ofb">
+<attr id="id">27</attr>
+<attr id="pos">27</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Iceland</text>
+<attributes.specific program="ofb">
+<attr id="id">28</attr>
+<attr id="pos">28</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Liechtenstein</text>
+<attributes.specific program="ofb">
+<attr id="id">29</attr>
+<attr id="pos">29</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Norway</text>
+<attributes.specific program="ofb">
+<attr id="id">30</attr>
+<attr id="pos">30</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Switzerland</text>
+<attributes.specific program="ofb">
+<attr id="id">31</attr>
+<attr id="pos">31</attr>
+</attributes.specific>
+</item>
+<item>
+<text>United Kingdom</text>
+<attributes.specific program="ofb">
+<attr id="id">32</attr>
+<attr id="pos">32</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Other country outside the EU/EEA</text>
+<attributes.specific program="ofb">
+<attr id="id">33</attr>
+<attr id="pos">33</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P03 primary role</description>
+<class>select</class>
+<title>Which role best describes your primary position with respect to the registry? Please choose one.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Registry lead or principal investigator</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Registry manager or coordinator</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Data protection officer</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Governance, legal or compliance officer</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Data manager</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Volunteer</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P04 registry name</description>
+<class>text</class>
+<title>Full name of the registry, in English if available, with the acronym in brackets.</title>
+<explanation>The name is used only to detect duplicate responses and to match the registry with public directories. It will not be published without your consent.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Registry name</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="restrictions.max">150</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P05 definition fit</description>
+<class>select</class>
+<title>Does this definition describe your registry?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Partly</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P06 definition change</description>
+<class>text</class>
+<title>What would need to change or be added to the definition so that it fits your registry?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+<item>
+<text>Your answer</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="restrictions.max">500</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P07 registry category</description>
+<class>select</class>
+<title>Which category best describes your registry? Please choose the main one.</title>
+<explanation>A population-based registry covers everyone in a defined geographical or administrative population, irrespective of disease. A disease- or condition-specific registry covers persons defined by a disease, condition, procedure or treatment, irrespective of population.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Population-based or public health registry (e.g., population-based cancer registry, birth registry)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Medical registry: population defined by a disease, condition, procedure or treatment (incl. quality registries)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Mortality registry (deaths, causes of death)</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Registry for medicinal products or medical devices (e.g., implant registry)</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Clinical Audit Registry</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Other type</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P08a geographic area</description>
+<class>select</class>
+<title>From which geographic area does the registry collect data? If several apply, please choose the widest.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Single site / local (e.g. one city or municipality)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Regional (sub-national)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Nationwide</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Several countries in Europe, all within the EU/EEA (the 27 EU Member States plus Iceland, Liechtenstein and Norway)</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Several countries in Europe, including at least one outside the EU/EEA (e.g. UK, Switzerland)</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Several continents or worldwide (global)</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P09 operator type</description>
+<class>select</class>
+<title>What type of organisation operates the registry, i.e. is responsible for it? Please choose the main operator.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Public authority or agency</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>University or research institute</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Hospital or other healthcare provider</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Scientific or medical society or other health professionals' organisation</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Patient organisation</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Health insurance fund</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>International or supranational body</text>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Private for-profit company</text>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Non-profit organisation or foundation (e.g., charity, non-profit limited company)</text>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P10 legal entity</description>
+<class>select</class>
+<title>Which of the following describes the legal entity that operates the registry?</title>
+<explanation>The answer refers to the legal entity as a whole, regardless of how many registries it operates.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">10</attr>
+<attr id="pos">10</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>A natural person (e.g., an individual researcher or physician)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A legal entity with fewer than 10 staff and an annual turnover and/or annual balance sheet total of no more than EUR 2 million (micro-enterprise)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A larger legal entity (e.g., a university, hospital or authority hosting the registry)</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P11 observation units</description>
+<class>text</class>
+<title>Approximately how many observation units (persons, cases or records) are included in the registry?</title>
+<explanation>Please provide your best estimate; if exact figures are unavailable, please round. If the registry has not yet included any observation units, please enter 0.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">11</attr>
+<attr id="pos">11</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Total number of observation units currently included</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="restrictions.charset">number</attr>
+<attr id="restrictions.min">0</attr>
+<attr id="dkText">Don't know</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Number of observation units newly included per year (average of the last 3 full calendar years; if the registry has existed for less than 3 years, the average since its start; if it started less than one year ago, your best estimate for a full year)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="restrictions.charset">number</attr>
+<attr id="restrictions.min">0</attr>
+<attr id="dkText">Don't know</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P12 legal confidence</description>
+<class>select</class>
+<title>How confident are you in answering questions about the legal framework of your registry?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">12</attr>
+<attr id="pos">12</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Very confident</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Fairly confident</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not very confident</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not at all confident</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P03 multiple roles</description>
+<class>select</class>
+<title>Are you fulfilling multiple roles?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">13</attr>
+<attr id="pos">13</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P03 additional roles</description>
+<class>checkbox</class>
+<title>Please choose the additional role(s).</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">14</attr>
+<attr id="pos">14</attr>
+</attributes.specific>
+<item>
+<text>Registry lead or principal investigator</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Registry manager or coordinator</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Data protection officer</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Governance, legal or compliance officer</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Data manager</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Volunteer</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P08b institutions</description>
+<class>select</class>
+<title>From how many institutions does the registry collect data?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">15</attr>
+<attr id="pos">15</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>A single institution (e.g. one hospital, clinic or laboratory)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A small number of institutions (2–5)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Multiple institutions (6–20)</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Many institutions (more than 20)</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not limited to specific institutions (e.g. population-based or open participation, such as via registries, insurers or self-reporting)</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<section>
+<title>Module A – Landscape</title>
+<attributes.specific program="ofb">
+<attr id="id">LA</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+<question>
+<description>A01 start year</description>
+<class>text</class>
+<title>In which year did the registry start collecting data (first observation unit collected)?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+<item>
+<text>Year</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="restrictions.charset">year</attr>
+<attr id="restrictions.min">1900</attr>
+<attr id="restrictions.max">2026</attr>
+<attr id="dkText">Don't know</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A02 purposes</description>
+<class>checkbox</class>
+<title>What are the main purposes of the registry? Please select up to three.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="restrictions.max">3</attr>
+</attributes.specific>
+<item>
+<text>Quality assurance or benchmarking of care</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Clinical or epidemiological research</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Public health monitoring or surveillance</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Safety or effectiveness of medicinal products or medical devices (incl. regulatory or HTA use)</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Health care planning or policy</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Official statistics or reporting to national or international bodies</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Support of individual patient care</text>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A03 data sources</description>
+<class>checkbox</class>
+<title>Where does the registry's data come from? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Entered manually by health professionals (incl. registry staff) specifically for the registry (from both paper and electronic records)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Transferred from electronic health records or hospital information systems</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Reported by patients (e.g., questionnaires)</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Administrative or claims data</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Other registries or official records (e.g., population or death records)</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Laboratory, imaging or biobank data</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A04 linkage</description>
+<class>select</class>
+<title>Does the registry link its data with data from other sources at the level of individual persons?</title>
+<explanation>Other sources are, for example, hospital discharge data, other registries, or population and death records.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes, routinely</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Yes, for specific projects only</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A05 data made available</description>
+<class>select</class>
+<title>In the last three years, has the registry made data available to users outside the operating organisation?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes, including individual-level data (e.g., pseudonymised)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Yes, only aggregated or anonymised data</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A06 recipients</description>
+<class>checkbox</class>
+<title>Who received data from the registry? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Academic researchers in the same country</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Academic researchers in other EU/EEA countries</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Recipients outside the EU/EEA countries</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Pharmaceutical or medical device companies</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Public authorities, regulators or HTA bodies</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A07 access decisions</description>
+<class>select</class>
+<title>Who decides on requests from external users for access to registry data?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>A committee of the registry (e.g., use and access committee, steering or scientific committee; may include external members)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Management or administration of the operating organisation</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>An external authority or body</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No formal procedure (case by case)</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>The registry does not grant external access</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A08a standards</description>
+<class>checkbox</class>
+<title>Which of the following standards does the registry use? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>A common data model or common data set (e.g., OMOP CDM, domain-specific common data sets)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>HL7 FHIR for data exchange</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A metadata standard for describing the dataset (e.g., DCAT-AP or HealthDCAT-AP)</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Standardised definitions of data elements (e.g., ISO/IEC 11179)</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>None of these</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A09 directories</description>
+<class>checkbox</class>
+<title>In which public directories or catalogues is the registry currently listed? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>A national registry directory or national health data catalogue</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>HMA-EMA Catalogue of real-world data sources</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>European Directory of Registries of the EU Rare Disease Platform (ERDRI)</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A study register (e.g., ClinicalTrials.gov)</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Another international directory</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not listed in any directory</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A10 funding</description>
+<class>checkbox</class>
+<title>How is the registry currently funded? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">10</attr>
+<attr id="pos">10</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Permanent public funding (national or regional)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Time-limited public grants (national or EU)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Own budget of the host organisation</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Industry funding</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Charity or patient organisation funding</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Fees or contributions from participating sites or data users</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A11 staff and volunteers</description>
+<class>text</class>
+<title>Staff and volunteers</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">11</attr>
+<attr id="pos">11</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>How many staff, in full-time equivalents, work for the registry?</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="restrictions.charset">decimal</attr>
+<attr id="restrictions.min">0</attr>
+<attr id="dkText">Don't know</attr>
+</attributes.specific>
+</item>
+<item>
+<text>How many unpaid volunteers work for the registry?</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="restrictions.charset">number</attr>
+<attr id="restrictions.min">0</attr>
+<attr id="dkText">Don't know</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A01 not applicable</description>
+<class>checkbox</class>
+<title>If the registry has not yet started collecting data:</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">12</attr>
+<attr id="pos">12</attr>
+</attributes.specific>
+<item>
+<text>Not applicable (not yet collecting)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>A08b terminologies</description>
+<class>checkbox</class>
+<title>Which of the following terminologies does the registry use? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">13</attr>
+<attr id="pos">13</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>International classifications (e.g., ICD)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Clinical terminology: SNOMED CT</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Clinical terminology: LOINC</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Clinical terminology: ORPHAcodes</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>None of these</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<section>
+<title>Module B – Challenges</title>
+<attributes.specific program="ofb">
+<attr id="id">CH</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+<question>
+<description>B01 challenges today</description>
+<class>scale</class>
+<title>How much of a challenge is each of the following for the operation of your registry today?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<labels>
+<li i="1">Major challenge</li>
+<li i="2">Minor challenge</li>
+<li i="3">Not a challenge</li>
+</labels>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="scale.display">complete</attr>
+<attr id="scale.niveau">3</attr>
+<attr id="scale.direction">down</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Securing long-term funding</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Recruiting and retaining qualified staff</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Data quality and completeness</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Technical infrastructure and IT</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Interoperability and data exchange with other data systems (e.g., harmonising data with similar datasets)</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Working with industry partners</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>B02 expected EHDS challenges</description>
+<class>scale</class>
+<title>Regardless of whether your registry is formally obliged: how much of a challenge do you expect each of the following to be?</title>
+<explanation>Under the EHDS, health data holders describe their datasets for a national dataset catalogue and make data available to the health data access body when a data permit has been issued or a health data request has been approved.</explanation>
+<inputPosition>right</inputPosition>
+<labels>
+<li i="1">Major challenge</li>
+<li i="2">Minor challenge</li>
+<li i="3">Not a challenge</li>
+</labels>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="scale.display">complete</attr>
+<attr id="scale.niveau">3</attr>
+<attr id="scale.direction">down</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Preparing and updating a dataset description</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Managing patients' opt-out from secondary use under the EHDS alongside the registry's own consent or objection rules</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Covering the costs of preparing data for external users</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Keeping the registry's own rules and committees involved in decisions on data use</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Ensuring that external users interpret the registry data correctly</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Maintaining the trust of patients and data providers</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>B03 overall EHDS effect</description>
+<class>select</class>
+<title>Overall, how do you expect the EHDS to affect your registry?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Very negatively</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Rather negatively</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Neither positively nor negatively</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Rather positively</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Very positively</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>B04 opportunities</description>
+<class>checkbox</class>
+<title>Which opportunities do you see for your registry arising from the EHDS? Please select up to three.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="restrictions.max">3</attr>
+</attributes.specific>
+<item>
+<text>Greater visibility of the registry's data</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Access to data from other sources for linkage (e.g., electronic health records)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>More research collaboration, including cross-border</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>More uniform data access procedures</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Other opportunities, please specify:</text>
+<textinput>yes</textinput>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No opportunities expected</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>B05 measures</description>
+<class>checkbox</class>
+<title>Which measures has your registry taken or planned in response to the EHDS? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Improve or create documentation and metadata of the dataset</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Adopt or extend data standards</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Seek additional funding</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>In-house or external training of registry staff</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Join a network or use an intermediary for EHDS tasks</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Explore the simplified access procedure for 'trusted health data holders' (Art. 72 EHDS)</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Reduce data collection or consider closing the registry</text>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Wait for national guidance before acting</text>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No measures taken or planned</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">10</attr>
+<attr id="pos">10</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>B06 support</description>
+<class>checkbox</class>
+<title>What kind of support would help your registry most with EHDS-related requirements? Please select up to three.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="restrictions.max">3</attr>
+</attributes.specific>
+<item>
+<text>Guidance on how the EHDS applies to registries</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Templates (e.g., for dataset descriptions or data access agreements)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Financial support</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Legal advice or support</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Technical tools or infrastructure</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Training for registry staff</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Services of a network or intermediary</text>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Other, please specify:</text>
+<textinput>yes</textinput>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No support needed</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">10</attr>
+<attr id="pos">10</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>B05a EHDS preparation</description>
+<class>select</class>
+<title>How far has your registry got in preparing for its tasks under the EHDS?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable (registry not affected)</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Not started</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Planned</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Started</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Completed</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<section>
+<title>Module C – Legal framework and EHDS preparedness</title>
+<attributes.specific program="ofb">
+<attr id="id">LF</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+<question>
+<description>C01a GDPR legal basis</description>
+<class>checkbox</class>
+<title>Under the General Data Protection Regulation (GDPR), on which legal basis does the registry process personal data? Please select all that apply.</title>
+<explanation>The legal basis under the GDPR is the ground that makes the processing of personal data lawful, for example consent, a legal obligation or a task in the public interest. For health data, an additional condition under Art. 9(2) GDPR applies.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Explicit consent of the persons included</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A legal obligation of the operating organisation, laid down in EU or national law</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A task carried out in the public interest or in the exercise of official authority, laid down in EU or national law</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Legitimate interests of the operating organisation</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Other basis, please specify:</text>
+<textinput>yes</textinput>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable (no personal data)</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C01b legal instruments</description>
+<class>checkbox</class>
+<title>Which legal instruments govern the establishment, organisation and operation of the registry? Please select all that apply.</title>
+<explanation>The legal framework of the registry: all instruments that establish and govern the registry. Several instruments often apply at the same time.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>A law or regulation specifically for this registry or this type of registry</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A national health data or research data law that is not specific to registries</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A decree or implementing regulation (e.g., royal or ministerial decree)</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>An authorisation or decision of a competent authority (e.g., data protection supervisory authority, ethics committee)</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A contract or official mandate (e.g., commissioning by an authority)</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No specific instrument beyond the GDPR</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C02 level of instruments</description>
+<class>checkbox</class>
+<title>At which level were these legal instruments enacted? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>EU level (directly applicable EU regulation)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>National level</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Regional level (e.g., state, region, autonomous community)</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C03 references</description>
+<class>text</class>
+<title>If possible, please give the references of the main legal instrument(s) beyond GDPR: title, article or section, and a web link. Please do not enter names of persons.</title>
+<explanation>Format: Title; Art./Section; URL</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+<item>
+<text>References</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="restrictions.max">400</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C04 inclusion</description>
+<class>select</class>
+<title>How are persons currently included in the registry?</title>
+<explanation>This question is about inclusion in the registry, not about the legal basis under the GDPR.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>With their consent (opt-in)</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Without consent, but with a right to object (opt-out)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Without consent and without a right to object</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Different rules for different data providers or data types</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C05 reporting duty</description>
+<class>select</class>
+<title>Are data providers (e.g., hospitals or physicians) legally required to report data to the registry?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes, all data providers</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Yes, some data providers</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C06 basis for linkage</description>
+<class>checkbox</class>
+<title>What allows the registry to link data with other sources? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>An explicit provision in a registry-specific law</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A general legal provision on research or health data use</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Consent of the persons concerned</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Case-by-case approval by an authority or ethics committee</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A data-sharing or linkage agreement</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C07 basis for data sharing</description>
+<class>checkbox</class>
+<title>What allows the registry to make data available to external users for research? Please select all that apply.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>An explicit provision in a registry-specific law</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A general legal provision on research or health data use</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Consent of the persons concerned</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Case-by-case approval by an authority or ethics committee</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not applicable</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C08 transfer rules</description>
+<class>select</class>
+<title>Are there specific rules for transferring the registry's personal data to other countries?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes, in the registry's own legal basis or contracts</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No, only the general data protection rules apply</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Only anonymised or aggregated data are transferred abroad</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Only federated or remote analyses are run; no individual-level data leave the country</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No personal data are transferred abroad</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C09 barriers and enablers</description>
+<class>scale</class>
+<title>How does each of the following affect your registry's work?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<labels>
+<li i="1">Mainly a barrier</li>
+<li i="2">Neither</li>
+<li i="3">Mainly an enabler</li>
+</labels>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+<li i="1">Not applicable</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">10</attr>
+<attr id="pos">10</attr>
+<attr id="scale.display">complete</attr>
+<attr id="scale.niveau">3</attr>
+<attr id="scale.direction">down</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Requirements for obtaining and managing consent</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Rules on linking registry data with other data sources</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Differences in rules between regions or institutions in your country</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Approval procedures (e.g., ethics, data protection, authorities) and their duration</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Technical requirements to ensure legal compliance</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Rules on sharing data with other countries</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C10 health data holder</description>
+<class>select</class>
+<title>Do you consider the organisation operating your registry to be a 'health data holder' under the EHDS?</title>
+<explanation>Under the EHDS, a health data holder is an organisation or person in the health or care sector that has the right or obligation, as controller or joint controller, to process personal electronic health data. Natural persons and micro-enterprises are exempt from the duties unless national law provides otherwise.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">Don't know</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">11</attr>
+<attr id="pos">11</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Unclear to us</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not yet assessed</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C11 familiarity dataset description</description>
+<class>select</class>
+<title>How familiar are you with the EHDS requirements for describing datasets (dataset description for the national dataset catalogue)?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">12</attr>
+<attr id="pos">12</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Familiar with the details</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Familiar with the general requirement</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Have only heard of it</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Not familiar</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C13 aware of implementation</description>
+<class>select</class>
+<title>Are you aware of national implementation of the EHDS in your country?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">13</attr>
+<attr id="pos">13</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C13 implementation status</description>
+<class>scale</class>
+<title>To your knowledge, what is the current status in your country of the following?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<labels>
+<li i="1">Not started</li>
+<li i="2">In preparation</li>
+<li i="3">In place</li>
+</labels>
+<order>default</order>
+<residualOptions>
+<li i="0">I don't know</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">14</attr>
+<attr id="pos">14</attr>
+<attr id="scale.display">complete</attr>
+<attr id="scale.niveau">3</attr>
+<attr id="scale.direction">down</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>National legislation supplementing the EHDS rules on secondary use</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Designation of the health data access body or bodies</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Rules allowing health data intermediation entities to fulfil duties of health data holders</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Rules on fees for making health data available</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>A national dataset catalogue for health data</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C14 competent HDAB</description>
+<class>select</class>
+<title>The EHDS contains a rule on which health data access body decides on access to data from cross-border registries (Art. 76). To your knowledge, is it clear which health data access body would be competent for your registry?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<residualOptions>
+<li i="0">I don't know</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">15</attr>
+<attr id="pos">15</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes, it is clear</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No, it is unclear</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>I was not aware of this rule</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>C17 most urgent topics</description>
+<class>checkbox</class>
+<title>Which of these topics are the most urgent for your registry? Please select up to two.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">16</attr>
+<attr id="pos">16</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="restrictions.max">2</attr>
+</attributes.specific>
+<item>
+<text>Legal framework for registries</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Rules on linking registry data</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Procedures and time limits for data access</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Funding of registry tasks under the EHDS</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Cross-border use of registry data</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Recognition of registries' own governance in EHDS access procedures</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+<item>
+<text>None is urgent</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Don't know</text>
+<exclusive>yes</exclusive>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<section>
+<title>Closing</title>
+<attributes.specific program="ofb">
+<attr id="id">CL</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+<question>
+<description>Z01 follow-up interview</description>
+<class>select</class>
+<title>Would you be willing to take part in a follow-up interview of about 45 minutes?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+<item>
+<text>Yes – you will be redirected to a separate contact form</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<questionnaire>
+<title>Questionnaire</title>
+<attributes.specific program="ofb">
+<attr id="id">base</attr>
+<attr id="content">&lt;?xml version="1.0"?&gt;
+&lt;questionnaire&gt;
+
+&lt;page ident="intro" intID="2"&gt;
+&lt;question id="TX01" intID="1" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="pr1" intID="4"&gt;
+&lt;question id="PR01" intID="3" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="pr2" intID="12"&gt;
+&lt;php intID="5"&gt;&lt;![CDATA[
+if (value('PR01') == 2) {
+  goToPage('end');
+}
+]]&gt;&lt;/php&gt;
+&lt;question id="PR02" intID="6" /&gt;
+&lt;question id="PR03" intID="7" /&gt;
+&lt;question id="PR13" intID="8" /&gt;
+&lt;question id="PR04" intID="9" /&gt;
+&lt;question id="TX02" intID="10" /&gt;
+&lt;question id="PR05" intID="11" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="pr3" intID="18"&gt;
+&lt;php intID="13"&gt;&lt;![CDATA[
+if (value('PR13') == 1) {
+  question('PR14');
+}
+if (value('PR05') == 2 or value('PR05') == 3) {
+  question('PR06');
+}
+]]&gt;&lt;/php&gt;
+&lt;question id="PR07" intID="14" /&gt;
+&lt;question id="PR08" intID="15" /&gt;
+&lt;question id="PR15" intID="16" /&gt;
+&lt;question id="PR09" intID="17" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="pr4" intID="22"&gt;
+&lt;question id="PR10" intID="19" /&gt;
+&lt;question id="PR11" intID="20" /&gt;
+&lt;question id="PR12" intID="21" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="la1" intID="29"&gt;
+&lt;question id="LA01" intID="23" /&gt;
+&lt;question id="LA12" intID="24" /&gt;
+&lt;question id="LA02" intID="25" /&gt;
+&lt;question id="LA03" intID="26" /&gt;
+&lt;question id="LA04" intID="27" /&gt;
+&lt;question id="LA05" intID="28" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="la2" intID="37"&gt;
+&lt;php intID="30"&gt;&lt;![CDATA[
+if (value('LA05') == 1 or value('LA05') == 2) {
+  question('LA06');
+}
+]]&gt;&lt;/php&gt;
+&lt;question id="LA07" intID="31" /&gt;
+&lt;question id="LA08" intID="32" /&gt;
+&lt;question id="LA13" intID="33" /&gt;
+&lt;question id="LA09" intID="34" /&gt;
+&lt;question id="LA10" intID="35" /&gt;
+&lt;question id="LA11" intID="36" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="ch1" intID="41"&gt;
+&lt;question id="CH01" intID="38" /&gt;
+&lt;question id="CH02" intID="39" /&gt;
+&lt;question id="CH03" intID="40" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="ch2" intID="46"&gt;
+&lt;question id="CH04" intID="42" /&gt;
+&lt;question id="CH05" intID="43" /&gt;
+&lt;question id="CH07" intID="44" /&gt;
+&lt;question id="CH06" intID="45" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="lf1" intID="50"&gt;
+&lt;question id="TX03" intID="47" /&gt;
+&lt;question id="LF01" intID="48" /&gt;
+&lt;question id="LF02" intID="49" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="lf2" intID="55"&gt;
+&lt;php intID="51"&gt;&lt;![CDATA[
+// C01b options 1-4 -&gt; C02; options 1-5 -&gt; C03 (multiple choice: 2 = checked)
+$c01b_1to4 = (value('LF02_01') == 2 or value('LF02_02') == 2 or value('LF02_03') == 2 or value('LF02_04') == 2);
+$c01b_5 = (value('LF02_05') == 2);
+if ($c01b_1to4) {
+  question('LF03');
+}
+if ($c01b_1to4 or $c01b_5) {
+  question('LF04');
+}
+]]&gt;&lt;/php&gt;
+&lt;question id="LF05" intID="52" /&gt;
+&lt;question id="LF06" intID="53" /&gt;
+&lt;php intID="54"&gt;&lt;![CDATA[
+// A04 yes -&gt; C06; A05 yes -&gt; C07; P08a several countries/worldwide or A06 abroad -&gt; C08
+if (value('LA04') == 1 or value('LA04') == 2) {
+  question('LF07');
+}
+if (value('LA05') == 1 or value('LA05') == 2) {
+  question('LF08');
+}
+$p08_multi = in_array(value('PR08'), array(4, 5, 6));
+$a06_abroad = (value('LA06_02') == 2 or value('LA06_03') == 2);
+if ($p08_multi or $a06_abroad) {
+  question('LF09');
+}
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+&lt;page ident="lf3" intID="58"&gt;
+&lt;question id="TX04" intID="56" /&gt;
+&lt;question id="LF10" intID="57" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="lf4" intID="63"&gt;
+&lt;question id="TX05" intID="59" /&gt;
+&lt;question id="LF11" intID="60" /&gt;
+&lt;question id="LF12" intID="61" /&gt;
+&lt;question id="LF13" intID="62" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="lf5" intID="67"&gt;
+&lt;php intID="64"&gt;&lt;![CDATA[
+if (value('LF13') == 1) {
+  question('LF14');
+}
+if (in_array(value('PR08'), array(4, 5, 6))) {
+  question('LF15');
+}
+]]&gt;&lt;/php&gt;
+&lt;question id="TX06" intID="65" /&gt;
+&lt;question id="LF16" intID="66" /&gt;
+&lt;/page&gt;
+
+&lt;page ident="cl" intID="69"&gt;
+&lt;question id="CL01" intID="68" /&gt;
+&lt;/page&gt;
+
+&lt;/questionnaire&gt;</attr>
+<attr id="goodbye">&lt;h1&gt;Thank you for your participation!&lt;/h1&gt;
+&lt;p&gt;Your answers have been saved. You can now close the browser window.&lt;/p&gt;</attr>
+<attr id="selection">1</attr>
+</attributes.specific>
+</questionnaire>
+</surveyProject>
